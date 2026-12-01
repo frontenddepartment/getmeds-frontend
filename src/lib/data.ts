@@ -398,7 +398,7 @@ export const orderFaqs: FaqItem[] = [
   },
   {
     q: "When is customer support available?",
-    a: "<p>Getmeds customer support is available Monday to Saturday, 7:00 AM to 4:00 PM, through phone, Viber, WhatsApp, and Messenger.</p>",
+    a: "<p>Getmeds customer support is available Monday to Saturday, 7:00 AM to 6:00 PM, through phone, Viber, WhatsApp, and Messenger.</p>",
     schema: true,
   },
   {
