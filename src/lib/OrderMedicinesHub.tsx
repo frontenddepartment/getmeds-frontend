@@ -60,7 +60,7 @@ const WHY_GETMEDS = [
   {
     Icon: Headset,
     title: 'Customer Support',
-    desc: 'Order questions, delivery updates and urgent requests, Monday to Saturday, 7:00 AM to 4:00 PM.',
+    desc: 'Order questions, delivery updates and urgent requests, Monday to Saturday, 7:00 AM to 6:00 PM.',
   },
   {
     Icon: HandHeart,

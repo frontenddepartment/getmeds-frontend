@@ -467,7 +467,7 @@ export default function PapGuide() {
                 </span>
                 <p className="font-display mt-4 font-semibold text-black">Oras ng Operasyon</p>
                 <p className="mt-1 text-sm leading-relaxed text-ink-soft">
-                  <span className="font-semibold text-gray-800">Monday to Saturday,</span> 7:00 AM to 4:00 PM
+                  <span className="font-semibold text-gray-800">Monday to Saturday,</span> 7:00 AM to 6:00 PM
                 </p>
               </div>
             </div>
