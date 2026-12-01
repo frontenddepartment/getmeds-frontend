@@ -474,7 +474,7 @@ export function productSeo(model: CatalogModel, p: CatalogProduct): CatalogPageS
         </h1>
         {p.imageUrl ? (
           // eslint-disable-next-line @next/next/no-img-element -- crawler copy; Sanity CDN already serves a resized image
-          <img
+          <img data-protect-image
             src={p.imageUrl}
             alt={`${displayName}${p.form ? ` ${p.form}` : ''} by Getmeds Philippines`}
             width={400}

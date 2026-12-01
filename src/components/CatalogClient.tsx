@@ -1336,7 +1336,7 @@ export default function CatalogClient(_props: { initialFolder?: string } = {}) {
                           }}
                         >
                           <div className="w-10 h-10 bg-white border border-gray-100 p-1.5 rounded-lg flex items-center justify-center overflow-hidden">
-                            <img
+                            <img data-protect-image
                               src={getProductImage(sp, 80)}
                               className="w-full h-full object-contain mix-blend-multiply group-hover:scale-110 transition duration-300"
                               alt={sp.brandName || sp.name || 'Product'}
@@ -1409,7 +1409,7 @@ export default function CatalogClient(_props: { initialFolder?: string } = {}) {
                       return (
                         <div key={rowId} className="bg-white rounded-2xl border border-gray-100 shadow-sm p-4 flex gap-3">
                           <div className="w-14 h-14 bg-gray-50 rounded-xl overflow-hidden flex-shrink-0 border border-gray-100 p-1">
-                            <img
+                            <img data-protect-image
                               src={getProductImage(p, 120)}
                               alt={displayName}
                               className="w-full h-full object-contain mix-blend-multiply"
@@ -1472,7 +1472,7 @@ export default function CatalogClient(_props: { initialFolder?: string } = {}) {
                               <td className="px-6 py-4">
                                 <div className="flex items-center gap-4">
                                   <div className="w-12 h-12 bg-gray-50 rounded-xl overflow-hidden flex-shrink-0 border border-gray-100 p-1">
-                                    <img
+                                    <img data-protect-image
                                       src={getProductImage(p, 120)}
                                       alt={displayName}
                                       className="w-full h-full object-contain mix-blend-multiply"

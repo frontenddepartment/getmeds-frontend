@@ -804,7 +804,7 @@ export default function ProductDetailClient(_props: { categorySlug?: string; pro
                     className={`group/zoom relative flex aspect-[3/4] w-full shrink-0 items-center justify-center self-start overflow-hidden rounded-2xl bg-[#f3f6f9] sm:w-44 lg:w-52 ${hasImage ? 'cursor-zoom-in' : ''}`}
                   >
                     {hasImage ? (
-                      <img
+                      <img data-protect-image
                         src={resolvedImageUrl}
                         className="h-full w-full object-contain p-3 mix-blend-multiply transition-transform duration-500 group-hover/zoom:scale-105"
                         alt={`${displayName}${product.form ? ` ${product.form}` : ''} by Getmeds Philippines`}
@@ -1582,7 +1582,7 @@ export default function ProductDetailClient(_props: { categorySlug?: string; pro
             className="max-w-[90vw] max-h-[90vh] overflow-hidden rounded-2xl bg-white p-4 shadow-2xl relative"
             onClick={e => e.stopPropagation()}
           >
-            <img
+            <img data-protect-image
               src={getProductImage(product)}
               className="max-w-full max-h-[80vh] object-contain transition-transform duration-300 hover:scale-150 cursor-zoom-in"
               alt={product.name}

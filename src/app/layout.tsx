@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingContactButtons from "@/components/FloatingContactButtons";
 import RouteGate from "@/components/RouteGate";
+import ImageProtection from "@/components/ImageProtection";
 import { SITE_URL } from "@/lib/site";
 import { DEFAULT_OG_IMAGE } from "@/lib/pageMeta";
 
@@ -66,6 +67,8 @@ export default function RootLayout({
         <Navbar />
         <main id="main" tabIndex={-1} className="outline-none">{children}</main>
         <Footer />
+        {/* blocks right-click / drag / long-press save on product photos (img[data-protect-image]) */}
+        <ImageProtection />
         {/* bottom-right corner: Tawk.to live chat, WhatsApp / Viber / Messenger links, back-to-top
             (left off the business card pages, which have their own buttons; see RouteGate) */}
         <RouteGate>

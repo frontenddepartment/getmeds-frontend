@@ -97,7 +97,7 @@ export function ProductCard({ product }: { product: CatalogProduct }) {
     <Link href={productPath(product)} className="group flex flex-col rounded-3xl border border-gray-200 bg-white p-4 transition hover:-translate-y-1 hover:border-primary">
       <span className="relative block aspect-[16/9] overflow-hidden rounded-2xl bg-[#f3f6f9]">
         {product.imageUrl && (
-          <img src={product.imageUrl} alt={`${productCrumbLabel(product)} pack`} loading="lazy" className="h-full w-full object-contain p-2 mix-blend-multiply" />
+          <img data-protect-image src={product.imageUrl} alt={`${productCrumbLabel(product)} pack`} loading="lazy" className="h-full w-full object-contain p-2 mix-blend-multiply" />
         )}
       </span>
       {/rx/i.test(product.prescription || "") && (
