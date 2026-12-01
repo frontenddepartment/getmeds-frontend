@@ -542,7 +542,7 @@ export const contact = {
   hrEmails: ["hr@getmeds.ph", "hr2@getmeds.ph"],
   partnershipsPhone: "+63 919 076 9103",
   partnershipsEmail: "care@getmeds.ph",
-  address: "Unit 305, 17 Vatican Bldg., Vatican Drive, BF Resort Village, Las Piñas City, Metro Manila 1747",
+  address: "Unit 301 & 305, 17 Vatican Bldg., Vatican City Drive, B.F. Resort Village, Talon II, Las Piñas City, Metro Manila 1747",
   facebook: "https://www.facebook.com/getmedsphilippines/",
   messenger: "https://m.me/getmedsphilippines",
   whatsapp: "https://wa.me/639190769105",
