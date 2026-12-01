@@ -413,3 +413,11 @@ body {
     text-wrap: pretty;
   }
 }
+
+/* Product photos (see components/ImageProtection.tsx): no long-press "Save image" sheet on
+   iOS, no dragging the file out, no selecting it. A deterrent only; screenshots still work. */
+img[data-protect-image] {
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+  user-select: none;
+}
