@@ -295,7 +295,7 @@ export default function PapGuide() {
             kicker="PAP Guide"
             title="Mga Hakbang"
             plain
-            image={{ src: "/images/papguide.png", alt: "Young man checking the Patient Assistance Program on his phone", width: 1113, height: 1413 }}
+            image={{ src: "/images/papguide.png", alt: "Getmeds healthcare worker helping a senior patient check the Patient Assistance Program on her phone", width: 1113, height: 1414 }}
           >
             <ol>
               {STEPS.map((st, i) => {
